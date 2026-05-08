@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+venv/
+.env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs y datos (no subirlos)
+logs/
+data/
+
+# Pytest
+.pytest_cache/
